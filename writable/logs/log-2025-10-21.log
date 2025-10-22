@@ -1,0 +1,227 @@
+CRITICAL - 2025-10-21 04:12:50 --> ErrorException: Undefined variable $echo
+[Method: GET, Route: Dashboard]
+in APPPATH\Views\sistema.php on line 4.
+ 1 APPPATH\Views\sistema.php(4): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $echo', 'E:\\Xampp intaller files\\htdocs\\rutas\\app\\Views\\sistema.php', 4)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp intaller files\\htdocs\\rutas\\app\\Views\\sistema.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('sistema', [], true)
+ 5 APPPATH\Controllers\Sistema.php(17): view('sistema', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Sistema->listar_emergencias()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sistema))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 04:13:21 --> ErrorException: Array to string conversion
+[Method: GET, Route: Dashboard]
+in APPPATH\Views\sistema.php on line 4.
+ 1 APPPATH\Views\sistema.php(4): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'E:\\Xampp intaller files\\htdocs\\rutas\\app\\Views\\sistema.php', 4)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp intaller files\\htdocs\\rutas\\app\\Views\\sistema.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('sistema', [], true)
+ 5 APPPATH\Controllers\Sistema.php(17): view('sistema', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Sistema->listar_emergencias()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sistema))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 04:17:08 --> ErrorException: compact(): Undefined variable $1
+[Method: GET, Route: Dashboard]
+in APPPATH\Controllers\Sistema.php on line 18.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'compact(): Undefined variable $1', 'E:\\Xampp intaller files\\htdocs\\rutas\\app\\Controllers\\Sistema.php', 18)
+ 2 APPPATH\Controllers\Sistema.php(18): compact([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Sistema->listar_emergencias()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sistema))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 04:17:13 --> ErrorException: compact(): Undefined variable $1
+[Method: GET, Route: Dashboard]
+in APPPATH\Controllers\Sistema.php on line 18.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'compact(): Undefined variable $1', 'E:\\Xampp intaller files\\htdocs\\rutas\\app\\Controllers\\Sistema.php', 18)
+ 2 APPPATH\Controllers\Sistema.php(18): compact([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Sistema->listar_emergencias()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sistema))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 04:18:05 --> ErrorException: compact(): Undefined variable $1
+[Method: GET, Route: Dashboard]
+in APPPATH\Controllers\Sistema.php on line 18.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'compact(): Undefined variable $1', 'E:\\Xampp intaller files\\htdocs\\rutas\\app\\Controllers\\Sistema.php', 18)
+ 2 APPPATH\Controllers\Sistema.php(18): compact([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Sistema->listar_emergencias()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sistema))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 04:18:33 --> ErrorException: compact(): Undefined variable $1
+[Method: GET, Route: Dashboard]
+in APPPATH\Controllers\Sistema.php on line 18.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'compact(): Undefined variable $1', 'E:\\Xampp intaller files\\htdocs\\rutas\\app\\Controllers\\Sistema.php', 18)
+ 2 APPPATH\Controllers\Sistema.php(18): compact([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Sistema->listar_emergencias()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sistema))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 04:18:45 --> ErrorException: compact(): Undefined variable $1
+[Method: GET, Route: Dashboard]
+in APPPATH\Controllers\Sistema.php on line 18.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'compact(): Undefined variable $1', 'E:\\Xampp intaller files\\htdocs\\rutas\\app\\Controllers\\Sistema.php', 18)
+ 2 APPPATH\Controllers\Sistema.php(18): compact([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Sistema->listar_emergencias()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Sistema))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 04:38:22 --> ParseError: syntax error, unexpected identifier "header", expecting "function" or "const"
+[Method: GET, Route: Reportes]
+in APPPATH\Controllers\Reportes.php on line 41.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp intaller files\\htdocs\\rutas\\app\\Controllers\\reportes.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\reportes')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\reportes')
+ 4 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\reportes', true)
+ 5 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 05:08:02 --> ParseError: syntax error, unexpected token "*"
+[Method: GET, Route: Reportes]
+in APPPATH\Controllers\Reportes.php on line 47.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp intaller files\\htdocs\\rutas\\app\\Controllers\\Reportes.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Reportes')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Reportes')
+ 4 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Reportes', true)
+ 5 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-10-21 05:08:52 --> mysqli_sql_exception: Column 'latitud' cannot be null in E:\Xampp intaller files\htdocs\rutas\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp intaller files\htdocs\rutas\system\Database\MySQLi\Connection.php(312): mysqli->query('CALL sp_registr...', 0)
+#1 E:\Xampp intaller files\htdocs\rutas\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('CALL sp_registr...')
+#2 E:\Xampp intaller files\htdocs\rutas\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('CALL sp_registr...')
+#3 E:\Xampp intaller files\htdocs\rutas\app\Models\reportes_model.php(24): CodeIgniter\Database\BaseConnection->query('CALL sp_registr...', Array)
+#4 E:\Xampp intaller files\htdocs\rutas\app\Controllers\Reportes.php(35): App\Models\reportes_model->doSave(Array)
+#5 E:\Xampp intaller files\htdocs\rutas\system\CodeIgniter.php(933): App\Controllers\Reportes->doSave()
+#6 E:\Xampp intaller files\htdocs\rutas\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+#7 E:\Xampp intaller files\htdocs\rutas\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\Xampp intaller files\htdocs\rutas\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#9 E:\Xampp intaller files\htdocs\rutas\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 E:\Xampp intaller files\htdocs\rutas\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-10-21 05:08:52 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'latitud' cannot be null
+[Method: POST, Route: Upload]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 APPPATH\Models\reportes_model.php(24): CodeIgniter\Database\BaseConnection->query('CALL sp_registrar_emergencia (?,?,?,?,?,?,?,?,?,?,?,@s)', [...])
+ 2 APPPATH\Controllers\Reportes.php(35): App\Models\reportes_model->doSave([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->doSave()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 05:08:52 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'latitud' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('CALL sp_registrar_emergencia (\'asdd@gmail.com\',\'asda<sdA\',\'12212\',\'2025-10-21\',\'12:01\',NULL,NULL,\'1\',\'987654321\',\'asa\',\'1761023329_775b86d0ce4726ee9e68.png\',@s)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('CALL sp_registrar_emergencia (\'asdd@gmail.com\',\'asda<sdA\',\'12212\',\'2025-10-21\',\'12:01\',NULL,NULL,\'1\',\'987654321\',\'asa\',\'1761023329_775b86d0ce4726ee9e68.png\',@s)')
+ 3 APPPATH\Models\reportes_model.php(24): CodeIgniter\Database\BaseConnection->query('CALL sp_registrar_emergencia (?,?,?,?,?,?,?,?,?,?,?,@s)', [...])
+ 4 APPPATH\Controllers\Reportes.php(35): App\Models\reportes_model->doSave([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->doSave()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 05:08:52 --> [Caused by] mysqli_sql_exception: Column 'latitud' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('CALL sp_registrar_emergencia (\'asdd@gmail.com\',\'asda<sdA\',\'12212\',\'2025-10-21\',\'12:01\',NULL,NULL,\'1\',\'987654321\',\'asa\',\'1761023329_775b86d0ce4726ee9e68.png\',@s)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('CALL sp_registrar_emergencia (\'asdd@gmail.com\',\'asda<sdA\',\'12212\',\'2025-10-21\',\'12:01\',NULL,NULL,\'1\',\'987654321\',\'asa\',\'1761023329_775b86d0ce4726ee9e68.png\',@s)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('CALL sp_registrar_emergencia (\'asdd@gmail.com\',\'asda<sdA\',\'12212\',\'2025-10-21\',\'12:01\',NULL,NULL,\'1\',\'987654321\',\'asa\',\'1761023329_775b86d0ce4726ee9e68.png\',@s)')
+ 4 APPPATH\Models\reportes_model.php(24): CodeIgniter\Database\BaseConnection->query('CALL sp_registrar_emergencia (?,?,?,?,?,?,?,?,?,?,?,@s)', [...])
+ 5 APPPATH\Controllers\Reportes.php(35): App\Models\reportes_model->doSave([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->doSave()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-10-21 05:11:09 --> mysqli_sql_exception: Column 'longitud' cannot be null in E:\Xampp intaller files\htdocs\rutas\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp intaller files\htdocs\rutas\system\Database\MySQLi\Connection.php(312): mysqli->query('CALL sp_registr...', 0)
+#1 E:\Xampp intaller files\htdocs\rutas\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('CALL sp_registr...')
+#2 E:\Xampp intaller files\htdocs\rutas\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('CALL sp_registr...')
+#3 E:\Xampp intaller files\htdocs\rutas\app\Models\reportes_model.php(24): CodeIgniter\Database\BaseConnection->query('CALL sp_registr...', Array)
+#4 E:\Xampp intaller files\htdocs\rutas\app\Controllers\Reportes.php(35): App\Models\reportes_model->doSave(Array)
+#5 E:\Xampp intaller files\htdocs\rutas\system\CodeIgniter.php(933): App\Controllers\Reportes->doSave()
+#6 E:\Xampp intaller files\htdocs\rutas\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+#7 E:\Xampp intaller files\htdocs\rutas\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\Xampp intaller files\htdocs\rutas\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#9 E:\Xampp intaller files\htdocs\rutas\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 E:\Xampp intaller files\htdocs\rutas\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-10-21 05:11:09 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'longitud' cannot be null
+[Method: POST, Route: Upload]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 APPPATH\Models\reportes_model.php(24): CodeIgniter\Database\BaseConnection->query('CALL sp_registrar_emergencia (?,?,?,?,?,?,?,?,?,?,?,@s)', [...])
+ 2 APPPATH\Controllers\Reportes.php(35): App\Models\reportes_model->doSave([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->doSave()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 05:11:09 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'longitud' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('CALL sp_registrar_emergencia (\'asdd@gmail.com\',\'Un auto choco en arapito \',\'Pendiente\',\'2015-02-12\',\'12:02\',\'17\',NULL,\'1\',\'987654321\',\'Un auto choco\',\'1761023467_cd792e880c95b01dc94b.png\',@s)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('CALL sp_registrar_emergencia (\'asdd@gmail.com\',\'Un auto choco en arapito \',\'Pendiente\',\'2015-02-12\',\'12:02\',\'17\',NULL,\'1\',\'987654321\',\'Un auto choco\',\'1761023467_cd792e880c95b01dc94b.png\',@s)')
+ 3 APPPATH\Models\reportes_model.php(24): CodeIgniter\Database\BaseConnection->query('CALL sp_registrar_emergencia (?,?,?,?,?,?,?,?,?,?,?,@s)', [...])
+ 4 APPPATH\Controllers\Reportes.php(35): App\Models\reportes_model->doSave([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->doSave()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 05:11:09 --> [Caused by] mysqli_sql_exception: Column 'longitud' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('CALL sp_registrar_emergencia (\'asdd@gmail.com\',\'Un auto choco en arapito \',\'Pendiente\',\'2015-02-12\',\'12:02\',\'17\',NULL,\'1\',\'987654321\',\'Un auto choco\',\'1761023467_cd792e880c95b01dc94b.png\',@s)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('CALL sp_registrar_emergencia (\'asdd@gmail.com\',\'Un auto choco en arapito \',\'Pendiente\',\'2015-02-12\',\'12:02\',\'17\',NULL,\'1\',\'987654321\',\'Un auto choco\',\'1761023467_cd792e880c95b01dc94b.png\',@s)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('CALL sp_registrar_emergencia (\'asdd@gmail.com\',\'Un auto choco en arapito \',\'Pendiente\',\'2015-02-12\',\'12:02\',\'17\',NULL,\'1\',\'987654321\',\'Un auto choco\',\'1761023467_cd792e880c95b01dc94b.png\',@s)')
+ 4 APPPATH\Models\reportes_model.php(24): CodeIgniter\Database\BaseConnection->query('CALL sp_registrar_emergencia (?,?,?,?,?,?,?,?,?,?,?,@s)', [...])
+ 5 APPPATH\Controllers\Reportes.php(35): App\Models\reportes_model->doSave([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Reportes->doSave()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reportes))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 05:40:37 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "svg xml;charset=UTF-8,<svg xmlns='http:"
+[Method: GET, Route: image/svg%20xml;charset=UTF-8,%3Csvg%20xmlns=%27http:/www.w3.org/2000/svg%27%20viewBox=%270%200%2024%2024%27%3E%3Cpath%20fill=%27%23757575%27%20d=%27M7%2010l5%205%205-5z%27/%3E%3C/svg%3E]
+in SYSTEMPATH\Router\Router.php on line 737.
+ 1 SYSTEMPATH\Router\Router.php(204): CodeIgniter\Router\Router->checkDisallowedChars('image/svg xml;charset=UTF-8,<svg xmlns=\'http:/www.w3.org/2000/svg\' viewBox=\'0 0 24 24\'><path fill=\'#757575\' d=\'M7 10l5 5 5-5z\'/></svg>')
+ 2 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('image/svg xml;charset=UTF-8,<svg xmlns=\'http:/www.w3.org/2000/svg\' viewBox=\'0 0 24 24\'><path fill=\'#757575\' d=\'M7 10l5 5 5-5z\'/></svg>')
+ 3 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-10-21 05:41:33 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "svg xml;charset=UTF-8,<svg xmlns='http:"
+[Method: GET, Route: image/svg%20xml;charset=UTF-8,%3Csvg%20xmlns=%27http:/www.w3.org/2000/svg%27%20viewBox=%270%200%2024%2024%27%3E%3Cpath%20fill=%27%23757575%27%20d=%27M7%2010l5%205%205-5z%27/%3E%3C/svg%3E]
+in SYSTEMPATH\Router\Router.php on line 737.
+ 1 SYSTEMPATH\Router\Router.php(204): CodeIgniter\Router\Router->checkDisallowedChars('image/svg xml;charset=UTF-8,<svg xmlns=\'http:/www.w3.org/2000/svg\' viewBox=\'0 0 24 24\'><path fill=\'#757575\' d=\'M7 10l5 5 5-5z\'/></svg>')
+ 2 SYSTEMPATH\CodeIgniter.php(834): CodeIgniter\Router\Router->handle('image/svg xml;charset=UTF-8,<svg xmlns=\'http:/www.w3.org/2000/svg\' viewBox=\'0 0 24 24\'><path fill=\'#757575\' d=\'M7 10l5 5 5-5z\'/></svg>')
+ 3 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
